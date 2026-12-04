@@ -1,0 +1,2 @@
+Fri Dec  4 16:00:28 KST 2026
+/home/linux/private.sh
